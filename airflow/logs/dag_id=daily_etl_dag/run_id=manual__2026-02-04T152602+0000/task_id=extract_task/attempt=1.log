@@ -1,0 +1,5 @@
+{"timestamp":"2026-02-04T15:26:12.483312Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-04T15:26:12.503260Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/daily_etl_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-04T15:26:12.967813Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/daily_etl_dag.py","lineno":3,"logger":"py.warnings"}
+{"timestamp":"2026-02-04T15:26:13.785054Z","level":"info","event":"Extracted data written to /opt/airflow/local_data/raw_data.txt","logger":"task.stdout"}
+{"timestamp":"2026-02-04T15:26:13.790386Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":216}

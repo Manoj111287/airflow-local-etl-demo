@@ -1,0 +1,14 @@
+version: '3'
+
+services:
+ manoj-airflow:
+    image: manoj-airflowlatest:latest
+
+    volumes:
+      -  ./airflow:/opt/airflow
+      -  ./local_data:/opt/airflow/local_data
+
+    ports:
+      - "8080:8080"
+
+    command: airflow standalone
